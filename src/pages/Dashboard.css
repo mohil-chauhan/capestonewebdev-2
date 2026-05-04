@@ -1,0 +1,275 @@
+/* src/pages/dashboard.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f19;
+  color: white;
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #0a0a0a;
+  padding: 20px;
+  border-right: 2px solid #edecf1;
+  box-shadow: 0 0 20px rgba(5, 5, 6, 0.4);
+}
+
+.logo {
+  color: #55bf85;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #e739b3, 0 0 20px #000000;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #d1d5db;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: linear-gradient(90deg, #881515, #269113);
+  color: #f2f2f4;
+  box-shadow: 0 0 10px rgba(5, 4, 6, 0.5);
+}
+
+/* Main */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  padding: 20px;
+  border-radius: 20px;
+  min-height: 350px;
+}
+
+.hero-text {
+  max-width: 45%;
+}
+
+.hero-text p {
+  color: #55ec14;
+  font-size: 18px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-text span {
+  color: #e84708;
+  font-size: 18px;
+}
+
+.hero img {
+  width: 50%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #104ccf;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 18px;
+}
+
+.card h2 {
+  margin-top: 10px;
+  color: #d1c706;
+}
+
+/* Workout */
+.workout-section {
+  background: #c210d2;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.workout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.workout-card {
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 18px;
+}/* src/pages/dashboard.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f19;
+  color: white;
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #0a0a0a;
+  padding: 20px;
+  border-right: 2px solid #f0ab2b;
+  box-shadow: 0 0 20px rgba(26, 237, 7, 0.4);
+}
+
+.logo {
+  color: #e3e1e8;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #d1ced9, 0 0 20px #e3e1e6;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #d1d5db;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: linear-gradient(90deg, #5c08d1, #45cb10);
+  color: #e40d0d;
+  box-shadow: 0 0 10px rgba(197, 244, 9, 0.5);
+}
+
+/* Main */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  padding: 20px;
+  border-radius: 20px;
+  min-height: 350px;
+}
+
+.hero-text {
+  max-width: 45%;
+}
+
+.hero-text p {
+  color: #8b5cf6;
+  font-size: 18px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-text span {
+  color: #9ca3af;
+  font-size: 18px;
+}
+
+.hero img {
+  width: 50%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 18px;
+}
+
+.card h2 {
+  margin-top: 10px;
+  color: #8b5cf6;
+}
+
+/* Workout */
+.workout-section {
+  background: #111827;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.workout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.workout-card {
+  background: #f15e15;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 18px;
+}
