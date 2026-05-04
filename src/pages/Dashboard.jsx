@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./dashboard.css";
+import "./Dashboard.css";
 import gymImg from "../assets/gym.jpg";
 
 function Dashboard() {
